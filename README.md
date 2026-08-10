@@ -4,4 +4,4 @@ Sou Artur Pereira, estudante do curso de Sistemas de Informação na Universidad
 
 Tenho experiência com ferramentas como: Python, Flask, SLQ, HTML e CSS.
 
-Meu foco é construir um conhecimento sólido com ferramentas back-end e assim poder criar  ##sistemas funcionais, efetivos e seguros.
+Meu foco é construir um conhecimento sólido com ferramentas back-end e assim poder criar  sistemas funcionais, efetivos e seguros.
